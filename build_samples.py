@@ -41,7 +41,7 @@ YEARS = {
                                      labels=["HS or less", "Some college",
                                              "Bachelor", "Postgraduate"]
                                      ).astype(object)),
-    2020: dict(file="anes_timeseries_2020_csv_20220210_1.csv",
+    2020: dict(file="anes_timeseries_2020_csv_20220210.csv",
                cols={"V200001": "resp_id", "V202110x": "vote",
                      "V201549x": "race", "V201600": "gender",
                      "V201507x": "age", "V201511x": "educ",
