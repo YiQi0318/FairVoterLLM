@@ -1,0 +1,9 @@
+numpy
+pandas
+pyreadstat
+anthropic
+torch
+transformers
+accelerate
+huggingface_hub
+matplotlib
