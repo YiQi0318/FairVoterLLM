@@ -13,7 +13,7 @@ Usage:
   python run_prompt.py --model claude --k 1 --template decomposed \
       --sample anes2020_sample_5_2.csv --out runs6_2020_claude_decomposed.csv
   python run_prompt.py --model llama  --sample anes2020_sample_5_2.csv --out runs_2020_llama40.csv \
-      --llama-path /LOCAL2/yiqi/models/llama-3.1-8b-instruct
+      --llama-path /.../models/llama-3.1-8b-instruct
 Claude needs ANTHROPIC_API_KEY set; Llama needs a GPU.
 """
 import argparse
